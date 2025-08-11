@@ -1,4 +1,4 @@
-# InterviewHub - Online Interview Platform
+# CodeSync - Online Interview Platform
 
 A comprehensive online interview platform built with the MERN stack (MongoDB, Express.js, React, Node.js) featuring video calling, real-time code editing, and interview scheduling capabilities.
 
